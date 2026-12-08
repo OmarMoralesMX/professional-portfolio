@@ -4,6 +4,23 @@
 
 I work with business and technical teams to understand operational problems, assess financial implications and implementation risks, and define solutions that stakeholders can evaluate and users can validate.
 
+## Featured Solutions — Treasury Automation 2026
+
+Eight solution profiles illustrating my experience connecting financial operations, enterprise systems and controlled automation.
+
+| Solution | Technology | Business value |
+| --- | --- | --- |
+| [Cash Visibility Balance Automation](solutions/CVR-Automation.md) | SAP Fiori, C#, WPF, Excel | Consistent cash visibility |
+| [Stock Repurchase Reporting](solutions/Stock-Repurchase.md) | C#, Excel, Outlook | Repeatable reporting and VWAP tracking |
+| [Options Reporting Automation](solutions/SEC-Options.md) | C#, Excel | Reporting preparation and reconciliation |
+| [FX Pricing & Bank Metrics Analytics](solutions/Bank-Metrics.md) | Power BI, DAX | Comparable FX pricing |
+| [Bank Master Data Automation](solutions/Bank-Key-City.md) | SAP, C#, WebView2 | Controlled master-data remediation |
+| [Regional Pricing Rate Automation](solutions/APJ-Pricing-Rates.md) | SAP, .NET 10, Excel | Standardized pricing workbooks |
+| [Cash Flow Reconciliation Automation](solutions/Cash-Flow-Data-Template.md) | C#, Power BI, SAP | Duplicate-risk controls |
+| [Investment Cash Flow Reporting Automation](solutions/TDF-MMF-CFA.md) | SAP, C#, Excel | Structured investment reporting |
+
+These profiles describe professional capabilities and generalized solution patterns, not products offered for sale. No employer source code, screenshots or internal records are included.
+
 ## Selected Case Studies
 
 | Case | Business question | Validation focus |
